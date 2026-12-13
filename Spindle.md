@@ -75,8 +75,10 @@ Il valore di `stop_component_id` è l’**ID del nodo** (salvalo). Va letto dall
 4. In `http://spindle.htb/docs`, la voce **POST `/api/v1/build/{flow_id}/flow`** documenta `event_delivery=direct`. Questa modalità restituisce gli eventi del build nella stessa risposta. Il corpo `{}` è sufficiente perché il flow e il componente sono già salvati sul server. `log_builds=true` abilita la registrazione del build; non è il parametro che provoca l’esecuzione.
 ### 2.2 Inserire ed eseguire il payload
 
-Nel menu **Code** del Custom Component, 
+Nel menu **Code** del Custom Component: 
+
 ![](https://github.com/Xerand/Macchine-Hack-the-Box/blob/main/images/Pasted%20image%2020261212154901.png)
+
 sostituisci `build_output()` con:
 
 ```
