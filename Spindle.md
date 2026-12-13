@@ -53,7 +53,7 @@ Se apriamo il sito troviamo la dasboard di **Langflow 1.10.0**. La dashboard mos
 La versione 1.10.0 di Langflow è vulnerabile alla **CVE-2026-9198**. Si tratta di una vulnerabilità critica di esecuzione remota di codice (RCE) non autenticata. Consente a un attaccante remoto di ottenere il controllo completo del server concatenando un bypass dell'autenticazione con un difetto di iniezione di codice.
 
 Langflow permette di aprire e modificare i flow senza un login manuale. La **CVE-2026-9198** viene sfruttata facendo eseguire al backend il codice Python di un **Custom Component**.
-### Ricavare i valori per la richiesta
+### 2.1 Ricavare i valori per la richiesta
 
 1. Apri **Starter Project → Spindle Model Health Check**. Nell’URL compare un percorso simile a:
 
@@ -73,7 +73,7 @@ L’UUID dopo `/flow/` è il **`flow_id`** (salvalo). L’UUID dopo `/folder/` i
 Il valore di `stop_component_id` è l’**ID del nodo** (salvalo). Va letto dalla tua richiesta: cambia se ricrei il componente. Conviene ricavarlo _prima_ di inserire il payload, perché premere ▶ esegue il codice del nodo.
 
 4. In `http://spindle.htb/docs`, la voce **POST `/api/v1/build/{flow_id}/flow`** documenta `event_delivery=direct`. Questa modalità restituisce gli eventi del build nella stessa risposta. Il corpo `{}` è sufficiente perché il flow e il componente sono già salvati sul server. `log_builds=true` abilita la registrazione del build; non è il parametro che provoca l’esecuzione.
-### Inserire ed eseguire il payload
+### 2.2 Inserire ed eseguire il payload
 
 Nel menu **Code** del Custom Component, 
 ![[Pasted image 20261212154901.png]]
