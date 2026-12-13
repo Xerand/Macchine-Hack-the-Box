@@ -76,7 +76,7 @@ Il valore di `stop_component_id` è l’**ID del nodo** (salvalo). Va letto dall
 ### 2.2 Inserire ed eseguire il payload
 
 Nel menu **Code** del Custom Component, 
-![[Pasted image 20261212154901.png]]
+![](https://github.com/Xerand/Macchine-Hack-the-Box/blob/main/images/Pasted%20image%2020261212154901.png)
 sostituisci `build_output()` con:
 
 ```
