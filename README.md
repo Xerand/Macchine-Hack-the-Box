@@ -30,6 +30,7 @@
 - Silentium
 - Smarthire
 - Soulmate
+- Spindle
 - Stream
 - Touch
 - Wingdata
